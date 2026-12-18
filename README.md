@@ -18,9 +18,9 @@ and SSH access to `git.teletypegames.org` (the private host that serves the
 `inkwell` repo).
 
 ```bash
-git clone ssh://git@git.teletypegames.org:2222/games/inkwell-demo
+git clone ssh://git@git.teletypegames.org:2222/demos/inkwell-demo
 cd inkwell-demo
-go mod tidy        # fetches git.teletypegames.org/games/inkwell
+go mod tidy        # fetches git.teletypegames.org/engines/inkwell
 go run .
 ```
 
@@ -46,7 +46,7 @@ While iterating on the framework and the demo in parallel, point Go at a
 local checkout of `inkwell` with a temporary `replace` directive:
 
 ```bash
-go mod edit -replace=git.teletypegames.org/games/inkwell=../inkwell
+go mod edit -replace=git.teletypegames.org/engines/inkwell=../inkwell
 go mod tidy
 ```
 
